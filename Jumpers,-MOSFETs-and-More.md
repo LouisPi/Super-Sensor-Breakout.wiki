@@ -4,21 +4,21 @@ This wiki page is extremely important to read before using your Super Sensor Bre
 
 ### BMP_EN
 
-Solder this jumper to switch off power for the BMP388. 
+Solder the jumper or pull the pin high to switch on power for the BMP388. 
 
 ### SHT_EN
 
-Solder this jumper to switch off power for the SHT35-D. 
+Solder the jumper or pull the pin high to switch on power for the SHT35-D. 
 
 ### BNO_EN
 
-Solder this jumper to switch off power for the BNO055. 
+Solder the jumper or pull the pin high to switch on power for the BNO055. 
 
 ## MCP23008 Jumpers
 
 ### A0 (Address pin 0), A1 (Address pin 1) and A2 (Address pin 2)
 
-These pins allow for many different I2C addresses as shown in the table below. HIGH means connect to VCC and LOW means connect to GND. I2C addresses are hexadecimal but I have included the 7 bit binary version to show what changes (1s and 0s).
+These pins allow for many different I2C addresses as shown in the table below. HIGH means connect to VCC and LOW means connect to GND - this can be done with the pins or by using the jumpers. I2C addresses are hexadecimal but I have included the 7 bit binary version to show what changes (1s and 0s).
 
 |A0|A1|A2|I2C Address (Hexadecimal)|I2C Address (Binary)|
 |:---:|:---:|:---:|:---:|:---:|
@@ -33,13 +33,13 @@ These pins allow for many different I2C addresses as shown in the table below. H
 
 ## BMP388 Jumpers
 
-### BMP_ADDR
+### BMP_ADDR/SDO
 
-This jumper changes the I2C address of the BMP388. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x76 (1110110) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x77 (1110111). 
+The state of the jumper or the pin (SDO) change the I2C address of the BMP388 whilst I2C on the BMP388 is enabled. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x76 (1110110) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x77 (1110111). Please note this pin/jumper must be connected to either ground or VCC for I2C to work.
 
 ### BMP_I2C_EN
 
-Solder this jumper to enable I2C on the BMP388. Leave unconnected if you want to use SPI.
+Solder the jumper or pull the pin high to enable I2C on the BMP388. Leave unconnected if you want to use SPI.
 
 ## SHT35-D Jumpers
 
@@ -51,7 +51,7 @@ This jumper changes the I2C address of the SHT35-D. Connecting it to ground chan
 
 ### BNO_I2C_EN
 
-Solder this jumper to enable I2C on the BNO055. Leave unconnected if you want to use UART or HID-I2C.
+Solder the jumper or pull the pin high to enable I2C on the BNO055. Leave unconnected if you want to use UART or HID-I2C.
 
 ### BNO_ADDR
 
