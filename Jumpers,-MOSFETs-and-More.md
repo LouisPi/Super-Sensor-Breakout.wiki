@@ -18,7 +18,7 @@ Solder the jumper or pull the pin high to switch on power for the BNO055.
 
 ### A0 (Address pin 0), A1 (Address pin 1) and A2 (Address pin 2)
 
-These pins allow for many different I2C addresses as shown in the table below. HIGH means connect to VCC and LOW means connect to GND - this can be done with the pins or by using the jumpers. I2C addresses are hexadecimal but I have included the 7 bit binary version to show what changes (1s and 0s).
+These pins or jumpers allow for many different I2C addresses as shown in the table below. HIGH means connect to VCC and LOW means connect to GND - this can be done with the pins or by using the jumpers. I2C addresses are hexadecimal but I have included the 7 bit binary version to show what changes (1s and 0s).
 
 |A0|A1|A2|I2C Address (Hexadecimal)|I2C Address (Binary)|
 |:---:|:---:|:---:|:---:|:---:|
@@ -35,7 +35,7 @@ These pins allow for many different I2C addresses as shown in the table below. H
 
 ### BMP_ADDR/SDO
 
-The state of the jumper or the pin (SDO) change the I2C address of the BMP388 whilst I2C on the BMP388 is enabled. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x76 (1110110) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x77 (1110111). Please note this pin/jumper must be connected to either ground or VCC for I2C to work.
+The state of the jumper or the pin (SDO) changes the I2C address of the BMP388 whilst I2C on the BMP388 is enabled. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x76 (1110110) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x77 (1110111). Please note this pin/jumper must be connected to either ground or VCC for I2C to work.
 
 ### BMP_I2C_EN
 
@@ -45,7 +45,7 @@ Solder the jumper or pull the pin high to enable I2C on the BMP388. Leave unconn
 
 ### SHT_ADDR
 
-This jumper changes the I2C address of the SHT35-D. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x44 (1000100) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x45 (1000101).
+The state of the jumper or the pin changes the I2C address of the SHT35-D. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x44 (1000100) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x45 (1000101). Please note this pin/jumper must be connected to either ground or VCC for I2C to work.
 
 ## BNO055 Jumpers 
 
@@ -55,7 +55,7 @@ Solder the jumper or pull the pin high to enable I2C on the BNO055. Leave unconn
 
 ### BNO_ADDR
 
-This jumper changes the I2C address of the BNO055. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x28 (0101000) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x29 (0101001).
+The state of the jumper or the pin changes the I2C address of the BNO055 whilst I2C on the BNO055 is enabled. Connecting it to ground changes the last bit of the I2C address to 0, making the I2C address 0x28 (0101000) and connecting it to VCC changes the last bit of the I2C address to 1, making the I2C address 0x29 (0101001). Please note this pin/jumper must be connected to either ground or VCC for I2C to work.
 
 ### PS0 (Protocol Select Pin 0) and PS1 (Protocol Select Pin 1)
 
