@@ -5,7 +5,7 @@ Here is a table of the Python libraries we need and how to install them and some
 |Library Name|How To Install|Link to PyPi Project|What it does|
 |:---:|:---:|:---:|:---:|
 |adafruit-circuitpython-mcp230xx|`pip install adafruit-circuitpython-mcp230xx`|[https://pypi.org/project/adafruit-circuitpython-mcp230xx/](https://pypi.org/project/adafruit-circuitpython-mcp230xx/)|To communicate with the MCP23008|
-|Adafruit-BNO055||`pip install Adafruit-BNO055`|[https://pypi.org/project/Adafruit-BNO055/](https://pypi.org/project/Adafruit-BNO055/)|To communicate with the BNO055|
+|Adafruit-BNO055|`pip install Adafruit-BNO055`|[https://pypi.org/project/Adafruit-BNO055/](https://pypi.org/project/Adafruit-BNO055/)|To communicate with the BNO055|
 |adafruit-circuitpython-bmp3xx|`pip install adafruit-circuitpython-bmp3xx`|[https://pypi.org/project/adafruit-circuitpython-bmp3xx/](https://pypi.org/project/adafruit-circuitpython-bmp3xx/)|To communicate with the BMP388|
 |adafruit-circuitpython-sht31d|`pip install adafruit-circuitpython-sht31d`|[https://pypi.org/project/adafruit-circuitpython-sht31d/](https://pypi.org/project/adafruit-circuitpython-sht31d/)|To communicate with the SHT35-D|
 
