@@ -1,4 +1,4 @@
-The Super Sensor Breakout currently uses several Python libraries as well as a Python library made by me to manage the functions of the MCP23008 (enabling/disabling I2C, turning off sensors etc.) to work with a Raspberry Pi. **Note - I2C must be slowed down to 50KHz for the BNO055 to work with the Pi due to a clock stretching hardware fault** 
+The Super Sensor Breakout currently uses several Python libraries as well as a Python library made by me to manage the functions of the MCP23008 (enabling/disabling I2C for sensors, turning off sensors etc.) to work with a Raspberry Pi. 
 
 Here is a table of the Python libraries we need and how to install them and some extra info:
 
